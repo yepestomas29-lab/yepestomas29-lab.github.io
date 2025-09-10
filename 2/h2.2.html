@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Tamales Recocheros</title> <link rel="stylesheet" href="2.css">
+</head>
+<body>
+    <header class="header">
+        <div class="menu container"> <a href="#" class="logo">logo</a>
+            <input type="checkbox" id="menu"> <label for="menu">
+                <img src="menu.png" class="menu-icono" alt="menu">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">inicio</a></li>
+                    <li><a href="#">productos</a></li>
+                    <li><a href="#">contactos</a></li>
+                </ul>
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="car.svg" id="img-carrio" alt="carrito">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>imagen</th>
+                                        <th>nombre</th>
+                                        <th>precio</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-2">vaciar carrito</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="header-content container"> <div class="header-img">
+                <img src="n2.png" alt="">
+            </div>
+            <div class="header-txt">
+                <h1>MENU</h1>
+                <p>TAMALES</p>
+                <a href="#" class="btn-1">informacion</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="ofert container"> <div class="ofert-1">
+            <div class="ofert-img">
+                <img src="n.jpg" alt="">
+            </div>
+            <div class="ofert-txt">
+                <h3>Tamal Recochero sencillo</h3>
+                <a href="#" class="btn-2">informacion</a>
+            </div>
+        </div>
+
+        <div class="ofert-1">
+            <div class="ofert-img">
+                <img src="n.jpg" alt="">
+            </div>
+            <div class="ofert-txt">
+                <h3>Tamal Recochero vegetarano</h3>
+                <a href="#" class="btn-2">informacion</a>
+            </div>
+        </div>
+
+        <div class="ofert-1">
+            <div class="ofert-img">
+                <img src="n.jpg" alt="">
+            </div>
+            <div class="ofert-txt">
+                <h3>Tamal Recochero MIX</h3>
+                <a href="#" class="btn-2">informacion</a>
+            </div>
+        </div>
+
+        <div class="ofert-1">
+            <div class="ofert-img">
+                <img src="n.jpg" alt="">
+            </div>
+            <div class="ofert-txt">
+                <h3>Tamal Recochero Ranchero</h3>
+                <a href="#" class="btn-2">informacion</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="products container" id="lista-1">
+        <h2>productos</h2>
+        <div class="product-content">
+            <div class="product">
+                <img src="n.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Tamal Recochero sencillo</h3>
+                    <ul>
+                        <li>Base tradicional</li>
+                        <li>pollo</li>
+                    </ul>
+                    <p class="precio">$6.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-Id="1">agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="n.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Tamal Recochero vegetarano</h3>
+                    <ul>
+                        <li>Base tradicional</li>
+                        <li>huevo</li>
+                    </ul>
+                    <p class="precio">$6.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-Id="2">agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="n.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Tamal Recochero MIX</h3>
+                    <ul>
+                        <li>Base tradicional</li>
+                        <li>carne de cerdo</li>
+                        <li>tocino</li>
+                        <li>pollo</li>
+                        <li>huevo</li>
+                    </ul>
+                    <p class="precio">$12.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-Id="3">agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="n.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Tamal Recochero Ranchero</h3>
+                    <p>
+                        <ul>
+                            <li>chorizo santarozano</li>
+                            <li>Base tradicional</li>
+                            <li>carne de cerdo</li>
+                            <li>tocino</li>
+                            <li>pollo</li>
+                            <li>huevo</li>
+                        </ul>
+                    </p>
+                    <p class="precio">$15.500</p>
+                    <a href="#" class="agregar-carrito btn-2" data-Id="4">agregar al carrito</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="blog container"> <div class="blog-1">
+            <img src="n.jpg" alt="">
+            <h3>blog 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur quaerat blanditiis labore soluta perferendis non quasi, obcaecati suscipit enim doloribus.</p>
+        </div>
+
+        <div class="blog-1">
+            <img src="n.jpg" alt="">
+            <h3>blog 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur quaerat blanditiis labore soluta perferendis non quasi, obcaecati suscipit enim doloribus.</p>
+        </div>
+
+        <div class="blog-1">
+            <img src="n.jpg" alt="">
+            <h3>blog 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur quaerat blanditiis labore soluta perferendis non quasi, obcaecati suscipit enim doloribus.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="link">
+                <h3>WhatsApp</h3>
+                <ul>
+                    <li><a href="https://wa.me/573508964052?text=Hola%2C%20quiero%20hacer%20un%20pedido">3508964052</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Facebook</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/TamalitosRecocheros" target="_blank">Facebook</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Correo</h3>
+                <ul>
+                    <li><a href="mailto:tamalitosrecocheros@gmail.com">@tamalitosrecocheros</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>tik tok</h3>
+                <ul>
+                    <li><a href="https://www.tiktok.com/@tamalitosrecocheros" target="_blank">@tamalitosrecocheros</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="j2.2.js"></script>
+</body>
+</html>
